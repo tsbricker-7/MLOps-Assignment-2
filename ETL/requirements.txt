@@ -1,0 +1,8 @@
+# requirements.txt
+
+# Databricks SDK for Feature Engineering (includes the client used in the notebooks)
+databricks-feature-engineering
+
+# Optional: You may want to include the core databricks-sdk for other operations
+# databricks-sdk 
+
